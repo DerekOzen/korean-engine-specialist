@@ -2132,20 +2132,21 @@
   },
   {
     "id": "pg-161",
-    "path": "/base44-checkout-v7-12",
+    "path": "/checkout",
     "type": "product",
-    "title": "Base44 Checkout V7.12",
-    "seoTitle": "Base44 Checkout V7.12",
-    "seoDescription": "",
+    "title": "Checkout | Korean Engine Specialist",
+    "seoTitle": "Checkout | Korean Engine Specialist",
+    "seoDescription": "Complete your engine order. Delivery Australia-wide, or pickup and fitting at our Hallam workshop. Card, bank transfer or cash on delivery.",
     "layout": "mockup",
     "headerPartId": "header-3",
     "footerPartId": "footer-4",
-    "status": "draft",
+    "status": "published",
     "category": "Product",
     "createdAt": "2026-12-24T07:05:39.484Z",
     "createdBy": "joshua",
-    "updatedAt": "2026-12-24T07:05:39.484Z",
-    "updatedBy": "joshua"
+    "updatedAt": "2026-12-24T07:11:40.742Z",
+    "updatedBy": "joshua",
+    "noindex": true
   },
   {
     "id": "pg-162",
