@@ -46,14 +46,15 @@
     "layout": "mockup",
     "headerPartId": "header-3",
     "footerPartId": "footer-4",
-    "status": "published",
+    "status": "deleted",
     "category": "Product",
     "createdAt": "2026-10-28T02:28:17.112Z",
     "createdBy": "joshua",
-    "updatedAt": "2026-11-04T03:59:42.940Z",
+    "updatedAt": "2026-12-24T06:56:19.933Z",
     "updatedBy": "joshua",
     "featuredImage": "/uploads/hyundai-d4cb-2-5l-crdi-reconditioned-engine.webp",
-    "featuredImageAlt": "Hyundai D4CB 2.5 litre CRDi turbo-diesel engine, the unit fitted to the iLoad and iMax"
+    "featuredImageAlt": "Hyundai D4CB 2.5 litre CRDi turbo-diesel engine, the unit fitted to the iLoad and iMax",
+    "isHome": false
   },
   {
     "id": "pg-121",
