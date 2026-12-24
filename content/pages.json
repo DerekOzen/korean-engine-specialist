@@ -2114,16 +2114,19 @@
     "id": "pg-160",
     "path": "/engines/d4cb",
     "type": "page",
-    "title": "Base44 Engines D4cb V7.12",
-    "seoTitle": "Base44 Engines D4cb V7.12",
-    "seoDescription": "",
+    "title": "D4CB Reconditioned Engine | 2.5L CRDi iLoad & iMax",
+    "seoTitle": "D4CB Reconditioned Engine | 2.5L CRDi iLoad & iMax",
+    "seoDescription": "Reconditioned Hyundai D4CB 2.5L CRDi turbo-diesel engine for iLoad, iMax, H-1 and Starex. $4,200 supplied, $5,200 fitted, GST included.",
     "layout": "mockup",
     "headerPartId": "header-3",
     "footerPartId": "footer-4",
-    "status": "draft",
+    "status": "published",
     "createdAt": "2026-12-24T06:57:07.121Z",
     "createdBy": "joshua",
-    "updatedAt": "2026-12-24T06:57:07.121Z",
-    "updatedBy": "joshua"
+    "updatedAt": "2026-12-24T06:59:05.563Z",
+    "updatedBy": "joshua",
+    "featuredImageAlt": "Hyundai D4CB 2.5 litre CRDi turbo-diesel engine, the unit fitted to the iLoad and iMax",
+    "featuredImage": "/uploads/hyundai-d4cb-2-5l-crdi-reconditioned-engine.webp",
+    "category": "Product"
   }
 ]
