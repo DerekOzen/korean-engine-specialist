@@ -2109,5 +2109,21 @@
     "updatedAt": "2026-11-04T03:59:42.940Z",
     "updatedBy": "joshua",
     "noindex": true
+  },
+  {
+    "id": "pg-160",
+    "path": "/engines/d4cb",
+    "type": "page",
+    "title": "Base44 Engines D4cb V7.12",
+    "seoTitle": "Base44 Engines D4cb V7.12",
+    "seoDescription": "",
+    "layout": "mockup",
+    "headerPartId": "header-3",
+    "footerPartId": "footer-4",
+    "status": "draft",
+    "createdAt": "2026-12-24T06:57:07.121Z",
+    "createdBy": "joshua",
+    "updatedAt": "2026-12-24T06:57:07.121Z",
+    "updatedBy": "joshua"
   }
 ]
