@@ -246,14 +246,15 @@
     "layout": "mockup",
     "headerPartId": "header-3",
     "footerPartId": "footer-4",
-    "status": "published",
+    "status": "deleted",
     "category": "Product",
     "createdAt": "2026-10-28T02:28:17.112Z",
     "createdBy": "joshua",
-    "updatedAt": "2026-11-04T03:59:42.940Z",
+    "updatedAt": "2026-12-24T07:23:47.510Z",
     "updatedBy": "joshua",
     "featuredImage": "/uploads/hyundai-kia-g4nb-1-8l-petrol-engine.webp",
-    "featuredImageAlt": "Hyundai and Kia G4NB 1.8 litre petrol engine"
+    "featuredImageAlt": "Hyundai and Kia G4NB 1.8 litre petrol engine",
+    "isHome": false
   },
   {
     "id": "pg-131",
