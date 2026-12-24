@@ -206,14 +206,15 @@
     "layout": "mockup",
     "headerPartId": "header-3",
     "footerPartId": "footer-4",
-    "status": "published",
+    "status": "deleted",
     "category": "Product",
     "createdAt": "2026-10-28T02:28:17.112Z",
     "createdBy": "joshua",
-    "updatedAt": "2026-11-04T03:59:42.940Z",
+    "updatedAt": "2026-12-24T07:21:48.432Z",
     "updatedBy": "joshua",
     "featuredImage": "/uploads/hyundai-kia-g4kj-2-4l-gdi-petrol-engine.webp",
-    "featuredImageAlt": "Hyundai and Kia G4KJ 2.4 litre Theta II GDI petrol engine"
+    "featuredImageAlt": "Hyundai and Kia G4KJ 2.4 litre Theta II GDI petrol engine",
+    "isHome": false
   },
   {
     "id": "pg-129",
