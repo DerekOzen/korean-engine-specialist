@@ -146,14 +146,15 @@
     "layout": "mockup",
     "headerPartId": "header-3",
     "footerPartId": "footer-4",
-    "status": "published",
+    "status": "deleted",
     "category": "Product",
     "createdAt": "2026-10-28T02:28:17.112Z",
     "createdBy": "joshua",
-    "updatedAt": "2026-11-04T03:59:42.940Z",
+    "updatedAt": "2026-12-24T07:18:10.212Z",
     "updatedBy": "joshua",
     "featuredImage": "/uploads/hyundai-g4ke-2-4l-petrol-engine.webp",
-    "featuredImageAlt": "Hyundai G4KE 2.4 litre petrol engine"
+    "featuredImageAlt": "Hyundai G4KE 2.4 litre petrol engine",
+    "isHome": false
   },
   {
     "id": "pg-126",
