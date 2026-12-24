@@ -226,14 +226,15 @@
     "layout": "mockup",
     "headerPartId": "header-3",
     "footerPartId": "footer-4",
-    "status": "published",
+    "status": "deleted",
     "category": "Product",
     "createdAt": "2026-10-28T02:28:17.112Z",
     "createdBy": "joshua",
-    "updatedAt": "2026-11-04T03:59:42.940Z",
+    "updatedAt": "2026-12-24T07:22:55.688Z",
     "updatedBy": "joshua",
     "featuredImage": "/uploads/hyundai-kia-g4na-2-0l-nu-petrol-engine.webp",
-    "featuredImageAlt": "Illustration of a 2.0 litre Nu four cylinder petrol engine of the type the G4NA model covers, naturally aspirated with port injection and no turbocharger"
+    "featuredImageAlt": "Illustration of a 2.0 litre Nu four cylinder petrol engine of the type the G4NA model covers, naturally aspirated with port injection and no turbocharger",
+    "isHome": false
   },
   {
     "id": "pg-130",
