@@ -815,12 +815,13 @@
     "layout": "mockup",
     "headerPartId": "header-3",
     "footerPartId": "footer-4",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-10-28T02:44:13.191Z",
     "createdBy": "joshua",
-    "updatedAt": "2026-11-04T03:59:42.940Z",
+    "updatedAt": "2026-12-24T07:11:24.894Z",
     "updatedBy": "joshua",
-    "noindex": true
+    "noindex": true,
+    "isHome": false
   },
   {
     "id": "pg-180",
