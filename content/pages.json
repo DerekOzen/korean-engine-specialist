@@ -862,13 +862,14 @@
     "layout": "mockup",
     "headerPartId": "header-3",
     "footerPartId": "footer-4",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-10-28T02:44:13.191Z",
     "createdBy": "joshua",
-    "updatedAt": "2026-11-04T03:59:42.940Z",
+    "updatedAt": "2026-12-24T07:27:57.082Z",
     "updatedBy": "joshua",
     "featuredImage": "/uploads/reconditioned-hyundai-engine-crated-for-delivery.jpg",
-    "featuredImageAlt": "Delivery & Returns"
+    "featuredImageAlt": "Delivery & Returns",
+    "isHome": false
   },
   {
     "id": "pg-182",
