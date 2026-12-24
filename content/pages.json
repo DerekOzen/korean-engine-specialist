@@ -186,14 +186,15 @@
     "layout": "mockup",
     "headerPartId": "header-3",
     "footerPartId": "footer-4",
-    "status": "published",
+    "status": "deleted",
     "category": "Product",
     "createdAt": "2026-10-28T02:28:17.112Z",
     "createdBy": "joshua",
-    "updatedAt": "2026-11-04T03:59:42.940Z",
+    "updatedAt": "2026-12-24T07:20:40.935Z",
     "updatedBy": "joshua",
     "featuredImage": "/uploads/hyundai-kia-g4kh-2-0l-theta-ii-turbo-petrol-engine.webp",
-    "featuredImageAlt": "Illustration of a 2.0 litre Theta II turbocharged GDI four cylinder petrol engine of the type the G4KH model covers, with the turbocharger mounted on the exhaust side"
+    "featuredImageAlt": "Illustration of a 2.0 litre Theta II turbocharged GDI four cylinder petrol engine of the type the G4KH model covers, with the turbocharger mounted on the exhaust side",
+    "isHome": false
   },
   {
     "id": "pg-128",
