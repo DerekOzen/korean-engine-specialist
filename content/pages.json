@@ -66,14 +66,15 @@
     "layout": "mockup",
     "headerPartId": "header-3",
     "footerPartId": "footer-4",
-    "status": "published",
+    "status": "deleted",
     "category": "Product",
     "createdAt": "2026-10-28T02:28:17.112Z",
     "createdBy": "joshua",
-    "updatedAt": "2026-11-04T03:59:42.940Z",
+    "updatedAt": "2026-12-24T07:13:19.895Z",
     "updatedBy": "joshua",
     "featuredImage": "/uploads/hyundai-kia-d4hb-2-2l-r-series-turbo-diesel-engine.webp",
-    "featuredImageAlt": "Hyundai and Kia D4HB 2.2 litre R-series turbo-diesel engine"
+    "featuredImageAlt": "Hyundai and Kia D4HB 2.2 litre R-series turbo-diesel engine",
+    "isHome": false
   },
   {
     "id": "pg-122",
