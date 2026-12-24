@@ -2368,19 +2368,21 @@
   },
   {
     "id": "pg-173",
-    "path": "/base44-engines-g4nc-v7-12",
+    "path": "/engines/g4nc",
     "type": "product",
-    "title": "Base44 Engines G4nc V7.12",
-    "seoTitle": "Base44 Engines G4nc V7.12",
-    "seoDescription": "",
+    "title": "G4NC Engine for Sale | 2.0L Nu GDI petrol",
+    "seoTitle": "G4NC Engine for Sale | 2.0L Nu GDI petrol",
+    "seoDescription": "G4NC 2.0L Nu GDI petrol engines for the Tucson. Brand-new and reconditioned options available, reconditioned from $3,400 with GST included. Supplied Australia-wide and fitted at our Hallam workshop.",
     "layout": "mockup",
     "headerPartId": "header-3",
     "footerPartId": "footer-4",
-    "status": "draft",
+    "status": "published",
     "category": "Product",
     "createdAt": "2026-12-24T07:05:39.484Z",
     "createdBy": "joshua",
-    "updatedAt": "2026-12-24T07:05:39.484Z",
-    "updatedBy": "joshua"
+    "updatedAt": "2026-12-24T07:25:04.989Z",
+    "updatedBy": "joshua",
+    "featuredImageAlt": "Hyundai and Kia G4NC 2.0 litre GDI petrol engine",
+    "featuredImage": "/uploads/hyundai-kia-g4nc-2-0l-gdi-petrol-engine.webp"
   }
 ]
