@@ -1,0 +1,14 @@
+[
+  {
+    "id": "js-my6olg8f-ygnmu",
+    "name": "Holiday open notice bar (auto-ends after 3 Jan 2027)",
+    "enabled": true,
+    "type": "inline",
+    "code": "(function(){\n  // Shows through 3 Jan 2027 (Melbourne time), then stops by itself\n  if(Date.now()>=Date.parse('2027-01-04T00:00:00+11:00'))return;\n  var ID='kes-holiday-bar';\n  function add(){\n    if(!document.body||document.getElementById(ID))return;\n    if(!document.getElementById(ID+'-css')){\n      var s=document.createElement('style');s.id=ID+'-css';\n      s.textContent='#kes-holiday-bar{position:sticky;top:0;z-index:999;box-sizing:border-box;width:100%;min-height:40px;display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:2px 12px;padding:8px 16px;background:#c8101a;color:#fff;font:700 15px/1.35 Inter,system-ui,sans-serif;text-align:center}#kes-holiday-bar a{color:#fff;text-decoration:underline;text-underline-offset:3px;white-space:nowrap}@media(max-width:640px){#kes-holiday-bar{font-size:14px;padding:7px 12px}}@media print{#kes-holiday-bar{display:none}}';\n      document.head.appendChild(s);\n    }\n    var b=document.createElement('div');\n    b.id=ID;b.setAttribute('role','region');b.setAttribute('aria-label','Holiday opening notice');\n    b.innerHTML='<span>We\\u2019re open throughout the holiday period</span><a href=\"tel:0389006005\">Call (03) 8900 6005</a>';\n    document.body.insertBefore(b,document.body.firstChild);\n  }\n  add();\n  window.addEventListener('load',function(){add();setTimeout(add,1500);});\n})();",
+    "placement": "footer",
+    "scope": "all",
+    "pages": [],
+    "autoInject": true,
+    "updatedAt": "2026-12-28T02:52:11.350Z"
+  }
+]
